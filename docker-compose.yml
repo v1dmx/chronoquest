@@ -1,0 +1,18 @@
+services:
+  chronoquest:
+    build: .
+    container_name: chronoquest-app
+    restart: unless-stopped
+    ports:
+      - '3000:3000'
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      CHRONO_DB_PATH: /app/.data/chronoquest.db
+      CHRONO_SESSION_SECRET: ${CHRONO_SESSION_SECRET:-change-me-in-production-32-chars-minimum}
+      CHRONO_ARCHIVE_ID_INACTIVITY_DAYS: 30
+    volumes:
+      - chronoquest_data:/app/.data
+
+volumes:
+  chronoquest_data:

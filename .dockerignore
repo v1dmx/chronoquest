@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+.data
+.git
+*.log
+.env
+.env.local
+public/assets/aistudio

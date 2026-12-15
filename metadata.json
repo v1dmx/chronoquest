@@ -1,0 +1,6 @@
+{
+  "name": "ChronoQuest — Темный архив времени",
+  "description": "Интерактивная историческая детектив-платформа в формате мобильной игры. Восстанавливайте временные линии по реальным датам, географии и причинам событий без регистрации.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
